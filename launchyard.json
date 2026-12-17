@@ -1,0 +1,83 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Brisk Planner",
+    "slug": "brisk-planner",
+    "genre": "workflow",
+    "seed": 50063442,
+    "os_target": "macos",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "task_tracker",
+        "name": "Task Tracker",
+        "desc": "Prioritized actionable items"
+      },
+      "query": {
+        "slot": "query",
+        "id": "fuzzy_search",
+        "name": "Substring Search",
+        "desc": "Case-insensitive keyword lookup"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "json_store",
+        "name": "JSON Lines Store",
+        "desc": "Human-readable local file with one JSON object per line",
+        "extra": {
+          "file": "items.jsonl"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "sharp",
+        "name": "Sharp Panels",
+        "desc": "Square panels and strong type",
+        "extra": {
+          "font": "\"Helvetica Neue\", Arial, sans-serif",
+          "pad": "12px",
+          "radius": "2px",
+          "weight": "700"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "plum_focus",
+        "name": "Plum Focus",
+        "desc": "Orchid on dark plum",
+        "extra": {
+          "accent": "#E879F9",
+          "bg": "#1E1030",
+          "danger": "#FDBA74",
+          "text": "#F5E1FA"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 0,
+      "list_limit": 87,
+      "tag_max": 15,
+      "title_max": 73,
+      "tone_shift": 2
+    },
+    "description": "Brisk Planner is a workflow helper built in Rust that keeps a list of Task Tracker in a JSON Lines Store file and finds them with Substring Search. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "11147cdd88fc5fe7e6a6353f670690c94a14298fb9162f621339136f347df152",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "brisk_planner/__init__.py",
+    "brisk_planner/__main__.py",
+    "brisk_planner/store.py",
+    "brisk_planner/ui.py",
+    "tests/test_store.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
